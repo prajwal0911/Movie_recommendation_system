@@ -1,2 +1,46 @@
-# Movie_recommendation_system
-Machine Learning-based Movie Recommendation System using Content &amp; Collaborative Filtering, deployed with Streamlit.
+# 🎬 Movie Recommendation System  
+### Personalized Content Discovery using Machine Learning  
+
+This project implements an **intelligent Movie Recommendation System** that helps users discover movies tailored to their preferences using **machine learning**.  
+It combines **Content-Based Filtering** and **Collaborative Filtering** techniques, deployed as an **interactive Streamlit web app**.
+
+---
+
+## 🚀 Features  
+✅ Personalized movie recommendations  
+✅ Integration with OMDb API for posters and details  
+✅ Interactive and responsive Streamlit interface  
+✅ Hybrid recommendation logic (content + collaborative)  
+✅ End-to-end ML pipeline (data → model → deployment)
+
+---
+
+## 🧠 System Overview  
+1. **Data Preprocessing** – Clean and prepare movie metadata.  
+2. **Feature Extraction** – Use TF-IDF vectorization to convert text to numerical features.  
+3. **Similarity Computation** – Use cosine similarity between movie vectors.  
+4. **Recommendation Engine** – Retrieve and rank most similar movies.  
+5. **Streamlit Deployment** – Simple, interactive web interface.
+
+---
+
+## 🗂️ Dataset & APIs  
+- **Dataset:** [Kaggle - TMDB 5000 Movie Dataset](https://www.kaggle.com/datasets/tmdb/tmdb-movie-metadata)  
+- **APIs:**  
+  - [OMDb API](https://www.omdbapi.com/) – For movie metadata.  
+---
+
+## 💻 Tech Stack  
+
+| Component | Technology |
+|------------|-------------|
+| Language | Python |
+| ML Libraries | pandas, numpy, scikit-learn |
+| Web Framework | Streamlit |
+| API | TMDb |
+| Deployment | Streamlit Cloud / Localhost |
+
+---
+
+## 🧩 Project Structure  
+
