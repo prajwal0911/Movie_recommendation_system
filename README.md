@@ -42,5 +42,4 @@ It combines **Content-Based Filtering** and **Collaborative Filtering** techniqu
 
 ---
 
-## 🧩 Project Structure  
 
