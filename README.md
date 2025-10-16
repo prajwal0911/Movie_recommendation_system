@@ -37,7 +37,7 @@ It combines **Content-Based Filtering** and **Collaborative Filtering** techniqu
 | Language | Python |
 | ML Libraries | pandas, numpy, scikit-learn |
 | Web Framework | Streamlit |
-| API | TMDb |
+| API | OMDb |
 | Deployment | Streamlit Cloud / Localhost |
 
 ---
